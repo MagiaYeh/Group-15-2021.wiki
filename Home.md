@@ -8,7 +8,13 @@ This is our agile project , our group is (no. 15)
 * Yifan Dong
 
 ## Stakeholder register
-
+This is a complete stakeholder register for your project.  
+This template has been designed by Group 15.
+|Stakeholder  | Title |Role|Power|Interest|Requirements|Communication
+|--|--|--|--|--|--|--|
+|Ye Fang|Manager|Sponsor|H|H|Finish the task effectively and manager it skillfully|WeChat group|
+|Bo Feng|Developer|Developer|H|H|Finish the task effectively,manager it skillfully and understand some new words|
+|Yifan Dong|CEO|Developer|H|H|Finish the task effectively and manager it skillfully|
 
 ## Personal
 
